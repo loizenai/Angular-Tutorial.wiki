@@ -13,6 +13,6 @@
 
 ## Related posts
 
-*[Nodejs Token Based Authentication Example](https://loizenai.com/nodejs-jwt-authentication-example-with-mysql-postgresql-database/)
-*[SpringBoot JWT Token Based Authentication Example](https://loizenai.com/spring-boot-security-jwt-authentication-example-mysql-postgresql-spring-jpa-restapis/)
-*[Angular 10 SpringBoot Token Based Authentication Example](https://loizenai.com/angular-10-spring-boot-jwt-token-based-authentication-example-spring-security-mysql-database/)
+* [Nodejs Token Based Authentication Example](https://loizenai.com/nodejs-jwt-authentication-example-with-mysql-postgresql-database/)
+* [SpringBoot JWT Token Based Authentication Example](https://loizenai.com/spring-boot-security-jwt-authentication-example-mysql-postgresql-spring-jpa-restapis/)
+* [Angular 10 SpringBoot Token Based Authentication Example](https://loizenai.com/angular-10-spring-boot-jwt-token-based-authentication-example-spring-security-mysql-database/)
